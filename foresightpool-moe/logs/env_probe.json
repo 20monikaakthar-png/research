@@ -1,0 +1,32 @@
+{
+  "platform": "Linux-6.1.158+-x86_64-with-glibc2.36",
+  "python": "3.11.2 (main, Apr  8 2026, 01:58:00) [GCC 12.2.0]",
+  "executable": "/home/user/research/foresightpool-moe/.venv/bin/python",
+  "cpu_count_logical": 2,
+  "cpu_count_physical": 1,
+  "ram_total_mib": 3940,
+  "ram_available_mib": 3643,
+  "disk_free_gib": 19.054,
+  "torch_available": false,
+  "torch_version": null,
+  "cuda_available": false,
+  "cuda_version": null,
+  "gpu_name": null,
+  "vram_mib": null,
+  "installed_packages": {
+    "numpy": "1.26.4",
+    "torch": null,
+    "PyYAML": "6.0.2",
+    "pytest": "8.3.5",
+    "matplotlib": "3.9.4",
+    "tiktoken": null,
+    "datasets": null,
+    "tokenizers": null
+  },
+  "git_version": "git version 2.39.5",
+  "outbound_pypi_head_check": "successful before venv creation (HTTP 200, 3s timeout)",
+  "venv_path": "/home/user/research/foresightpool-moe/.venv",
+  "guardrail_deviation": "PyPI torch==2.2.2 was initially installed and pulled CUDA dependency wheels despite no GPU. The large venv was removed; current isolated environment contains only pinned lightweight dependencies and no PyTorch. System torch was unavailable at initial probe. Install official CPU-only PyTorch separately before running tests/smoke.",
+  "ram_source": "/proc/meminfo",
+  "torch_version_runtime": null
+}

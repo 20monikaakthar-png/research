@@ -1,0 +1,5 @@
+numpy==1.26.4
+PyYAML==6.0.2
+pytest==8.3.5
+matplotlib==3.9.4
+# Install CPU-only PyTorch separately from the official CPU wheel index; do not use the PyPI CUDA bundle on constrained hosts.

@@ -1,0 +1,5 @@
+B=65536 upload=32710 download=32710 total=65420
+B=262144 upload=131002 download=131002 total=262004
+B=1048576 upload=524240 download=524240 total=1048480
+.
+1 passed in 10.16s
