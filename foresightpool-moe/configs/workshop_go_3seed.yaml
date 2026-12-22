@@ -1,0 +1,6 @@
+# Conditional template: do not run unless the audited Kill-Test is GO.
+seeds: [42, 123, 2026]
+winning_mechanism: FILL_AFTER_GO
+budget_bytes: FILL_AFTER_TIMING_PROBE
+methods: [independent_local, sparse_delta, pure_summary, winning_mechanism]
+n_rounds: FILL_AFTER_TIMING_PROBE

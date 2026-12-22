@@ -1,0 +1,49 @@
+{
+  "project": "foresightpool-moe",
+  "current_role": "ROLE_B_REDTEAM_AUDITOR",
+  "status": "STATIC_AUDITED_PENDING_COLAB_PYTORCH_GATE",
+  "deadline_target": "2026-12-30",
+  "hard_cutoff": "2026-12-31",
+  "env_summary": {
+    "os": "Linux-6.1.158+-x86_64-with-glibc2.36",
+    "python": "3.11.2",
+    "cpu_count": 2,
+    "ram_total_mib": 3940,
+    "ram_avail_mib": 3702,
+    "cuda_available": false,
+    "gpu_name": null,
+    "vram_mib": null,
+    "pytorch_installed": false
+  },
+  "completed_gates": [
+    "environment_probe",
+    "latest_source_py_compile_pass",
+    "cold_read_model_methods_runner_and_determinism_test",
+    "torch_independent_test_subset_20_passed",
+    "notebook_14_cell_json_unique_id_code_ast_validated",
+    "static_initialization_and_anchor_capacity_audit"
+  ],
+  "redteam_verdict": "STATIC_AUDITED_PENDING_COLAB_PYTORCH_GATE",
+  "timing_probe": {
+    "completed": false,
+    "sec_per_step_ntp": null,
+    "sec_per_step_kd": null,
+    "projected_killtest_gpu_hours": null
+  },
+  "killtest_verdict": null,
+  "go_nogo_rationale": "Static review and available Torch-independent tests passed. The mandatory Colab gate has not run; local PyTorch is absent by design, so do not authorize GPU timing or sweep until Colab Cell 5 passes.",
+  "active_blockers": [
+    "PyTorch is intentionally absent locally; full pytest, Torch-dependent baseline/resume/model tests, current smoke, and smoke audit remain unexecuted",
+    "Colab Cell 5 PyTorch/full-test/smoke/audit gate is pending",
+    "Colab 100-step timing probe and timing/quota review are pending; PROCEED_TO_SWEEP must remain False",
+    "T4 Kill-Test and result export have not run"
+  ],
+  "colab_bundle": {
+    "path": "foresightpool_moe_colab_bundle.zip",
+    "size_bytes": 45648,
+    "sha256": "409199e8250537c0367c209315aacceef5a3e5418d4de3917e381e077a65a5b3",
+    "colab_gate_passed": false
+  },
+  "colab_gpu_hours_spent": 0.0,
+  "last_updated_utc": "2026-12-22T00:00:00Z"
+}

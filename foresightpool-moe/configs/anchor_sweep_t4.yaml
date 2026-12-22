@@ -1,0 +1,4 @@
+base_config: killtest_t4.yaml
+budget_bytes: 262144
+method: pure_summary
+anchor_seqs: [16, 64, 256]

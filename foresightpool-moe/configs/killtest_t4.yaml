@@ -1,0 +1,13 @@
+experiment_name: killtest_t4_v1
+device: cuda
+dtype: float16_amp
+grad_checkpointing: false
+seed: 42
+n_peers: 4
+data: {dataset: tinystories, tokenizer: bpe_8192_disjoint, seq_len: 256, target_tokens_per_peer: 2000000, anchor_pool_seqs: 1024, val_seqs: 512, noniid_method: topic_dirichlet, dirichlet_alpha: 0.3}
+model: {vocab_size: 8192, d_model: 384, n_layers: 6, n_heads: 6, d_ff: 1536, max_seq_len: 256, tie_weights: true, dropout: 0.0}
+train: {batch_size: 16, grad_accum_steps: 1, local_steps_per_round: 50, n_rounds: 20, lr: 0.0006, min_lr: 0.00006, warmup_steps: 100, weight_decay: 0.1, grad_clip: 1.0, outer_lr: 1.0, lambda_kd: 0.5, kd_temperature: 2.0, kd_every_steps: 2, beta_ef: 1.0, quant_bits: 2, chunk_size: 256, top_m: 8, window_W: 1, anchor_seqs: 64}
+budgets_bytes: [65536, 262144, 1048576]
+methods: [independent_local, sparse_delta, pure_summary, hybrid]
+alpha_hybrid: 0.5
+audit_bin_sample_rounds: first_mid_last

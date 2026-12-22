@@ -1,0 +1,20 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,booktabs}
+\title{ForesightPool-MoE: Equal-Byte Kill-Test (Results Pending)}
+\author{Research artifact draft}
+\date{December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+This is a draft shell, not a result-bearing manuscript. The planned study compares public-anchor future-token summary exchange, sparse quantized parameter deltas, and independent local training under matched per-peer upload-plus-download byte budgets on non-IID text shards. No real T4 experiment has been run in this workspace, so no empirical performance claim is made. The smoke harness is solely a software validation aid and is not evidence about the research question.
+\end{abstract}
+\section{Status and scope}
+The measured unit convention is $1\,\mathrm{KiB}=1024$ bytes and $1\,\mathrm{MiB}=1{,}048{,}576$ bytes. Every direction must include packet headers and checksums; the constraint is $U_{p,r}+D_{p,r}\le B$. A real manuscript can be written only after the Colab timing probe, experiments, and independent audit are complete.
+\section{Prior work}
+Bibliographic details remain to be independently verified: SPES [VERIFY CITATION], SparseLoCo [VERIFY CITATION], FedMD [VERIFY CITATION], DeDLOC [VERIFY CITATION], and SWARM Parallelism [VERIFY CITATION].
+\section{Results}
+No real Kill-Test results are available. Smoke losses are not scientific results and are deliberately omitted.
+\section{Limitations}
+The present implementation is incomplete. It does not establish a positive or negative answer to the research question, does not demonstrate consumer-PC feasibility, and makes no security claim.
+\end{document}

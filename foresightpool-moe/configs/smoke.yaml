@@ -1,0 +1,13 @@
+experiment_name: smoke_cpu_v1
+device: cpu
+dtype: float32
+num_threads: 2
+seed: 42
+n_peers: 4
+data: {dataset: synthetic_noniid, vocab_size: 512, seq_len: 64, peer_train_seqs: 48, anchor_pool_seqs: 32, val_seqs: 24, dirichlet_alpha: 0.3}
+model: {vocab_size: 512, d_model: 64, n_layers: 2, n_heads: 2, d_ff: 256, max_seq_len: 64, tie_weights: true, dropout: 0.0, use_moe_microexperts: false}
+train: {batch_size: 4, grad_accum_steps: 1, local_steps_per_round: 6, n_rounds: 4, lr: 0.0015, weight_decay: 0.01, outer_lr: 1.0, lambda_kd: 0.5, kd_temperature: 2.0, kd_every_steps: 1, beta_ef: 1.0, quant_bits: 2, chunk_size: 256, top_m: 8, window_W: 1, anchor_seqs: 8}
+budgets_bytes: [4096, 65536]
+methods: [independent_local, sparse_delta, pure_summary, hybrid]
+alpha_hybrid: 0.5
+save_all_audit_bins: true
